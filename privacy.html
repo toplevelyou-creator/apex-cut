@@ -1,40 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apex Cut — Privacy Policy</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apex Cut — Privacy Policy</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <p><a href="index.html">← Apex Cut</a></p>
-  <h1>Privacy Policy</h1>
-  <p><em>Last updated: November 16, 2026</em></p>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./"><img src="icon.svg" alt=""> Apex Cut</a>
+      <nav><a href="./#download">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: November 28, 2026</p>
 
-  <h2>Who we are</h2>
-  <p>Apex Cut is a desktop video-editing app run by the creator behind <strong>toplevelyou</strong> (contact: <a href="mailto:toplevelyou@gmail.com">toplevelyou@gmail.com</a>). It is used only to publish videos to the owner's own social media accounts.</p>
+    <p>This policy explains what information Apex Cut ("the app", "we") uses and how. Apex Cut is a free desktop video editor for macOS, published by Mauricio Patiño Domínguez (Top Level You), Mexico City, Mexico. Contact: <a href="mailto:toplevelyou@gmail.com">toplevelyou@gmail.com</a>.</p>
 
-  <h2>What data Apex Cut accesses</h2>
-  <p>When you connect an account, Apex Cut uses the official sign-in of each platform (Google/YouTube, TikTok, Meta/Instagram) and receives only what the requested permissions allow:</p>
-  <ul>
-    <li><strong>YouTube:</strong> permission to upload videos and set their details (title, description, privacy, schedule) on your channel, and your channel's basic info.</li>
-    <li><strong>TikTok:</strong> your basic profile info (open ID, display name, avatar) and permission to upload or post videos to your account.</li>
-    <li><strong>Instagram:</strong> your basic account info and permission to publish content to your professional account.</li>
-  </ul>
+    <h2>The short version</h2>
+    <ul>
+      <li>Apex Cut runs on your own Mac. There are no Apex Cut user accounts, no analytics and no advertising.</li>
+      <li>Your videos, projects and transcriptions stay on your Mac unless you choose to publish a video.</li>
+      <li>The access TikTok, YouTube or Instagram grants when you connect an account is stored only on your Mac, encrypted with the macOS Keychain.</li>
+      <li>We never sell, rent or share your information.</li>
+    </ul>
 
-  <h2>How the data is used and stored</h2>
-  <p>Access tokens and app credentials are stored only on your own computer, inside Apex Cut. They are used only to publish the videos you choose to publish. Your videos and project files stay on your computer except when you publish them to the platform you select.</p>
-  <p>Apex Cut does not sell, share or transfer your data to anyone, does not use it for advertising, and does not send it to any server operated by Apex Cut.</p>
+    <h2>Your media and projects</h2>
+    <p>The videos you import, your edits and the transcriptions the app creates are processed and saved on your Mac. They are not sent to us. Speech transcription runs on your Mac with a downloadable open-source model.</p>
 
-  <h2>Google API Services</h2>
-  <p>Apex Cut's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Apex Cut uses YouTube API Services; see also the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <h2>TikTok</h2>
+    <p>When you press Connect TikTok, you sign in on TikTok’s own authorization page (TikTok Login Kit). Apex Cut never sees your TikTok password. With your permission the app receives:</p>
+    <table>
+      <tr><th>Permission (scope)</th><th>What Apex Cut uses it for</th></tr>
+      <tr><td>user.info.basic</td><td>Your open ID, display name and avatar, to show which account a video will be posted to.</td></tr>
+      <tr><td>video.publish</td><td>To post a video to your TikTok profile when you press Post, with the caption, privacy level and interaction settings you chose.</td></tr>
+      <tr><td>video.upload</td><td>To send a video to your TikTok inbox as a draft when you choose “Send to drafts”.</td></tr>
+    </table>
+    <p>The app also reads your account’s posting options from TikTok (for example, which privacy levels you can use and the maximum video length) so it only shows valid choices.</p>
+    <p><strong>Sign-in service.</strong> TikTok requires Apex Cut’s app secret to stay off users’ computers, so the last step of signing in (and renewing access later) goes through a small Apex Cut sign-in service hosted on Supabase. It receives the one-time authorization code or renewal token, adds Apex Cut’s secret, asks TikTok for your access tokens and passes TikTok’s answer straight back to your Mac. It does not store your tokens or any other data; its hosting provider may keep standard technical logs that a request happened.</p>
+    <p>Your access and refresh tokens are then stored on your Mac, encrypted with the macOS Keychain, and used only for the requests you start in the app. If you use your own TikTok developer app instead (Advanced), the sign-in goes directly from your Mac to TikTok.</p>
 
-  <h2>Removing access and deleting data</h2>
-  <p>You can disconnect an account in Apex Cut at any time, which deletes its stored token from your computer. You can also revoke access from each platform: Google at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, TikTok under Settings › Security › Manage app permissions, and Instagram under Settings › Website permissions › Apps and websites.</p>
+    <h2>YouTube (Google)</h2>
+    <p>If you connect YouTube, Apex Cut uses your permission to upload videos and set their details (title, description, privacy, schedule) on your channel, and reads your channel’s basic info. Tokens are stored only on your Mac, encrypted.</p>
+    <p>Apex Cut’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Apex Cut uses YouTube API Services; see also the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-  <h2>Contact</h2>
-  <p>Questions: <a href="mailto:toplevelyou@gmail.com">toplevelyou@gmail.com</a></p>
-</main>
+    <h2>Instagram (Meta)</h2>
+    <p>If you connect Instagram, Apex Cut uses your permission to read your professional account’s basic info and to publish the Reels you choose. Tokens are stored only on your Mac, encrypted.</p>
+
+    <h2>What is sent, and to whom</h2>
+    <p>Apex Cut sends data only to the platform you publish to, and only when you ask it to: the video file, its caption or description, and the settings you selected. Videos are uploaded directly from your Mac. The platforms’ handling of your content is governed by their own privacy policies.</p>
+    <p>The app may download, from public sources, tools it needs to work on your Mac (for example the transcription model). These downloads include none of your information.</p>
+
+    <h2>Removing access and deleting data</h2>
+    <ul>
+      <li>Disconnect any account in Apex Cut (Publish ▸ Accounts ▸ Disconnect). This deletes its tokens from your Mac.</li>
+      <li>Revoke access from each platform at any time: TikTok under Settings and privacy ▸ Security and permissions ▸ Apps and services permissions; Google at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>; Instagram under Settings ▸ Website permissions ▸ Apps and websites.</li>
+      <li>Deleting a project folder or uninstalling the app removes your projects and settings from your Mac.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Apex Cut is not directed to children under 13 (or the minimum age required by the platforms you connect), and we do not knowingly process their information.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, this page and its date will be updated.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:toplevelyou@gmail.com">toplevelyou@gmail.com</a></p>
+  </main>
+  <footer>
+    <div class="wrap"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><span>© 2026 Top Level You</span></div>
+  </footer>
 </body>
 </html>
