@@ -1,18 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apex Cut</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apex Cut — free video editor for creators (macOS beta)</title>
+  <meta name="description" content="Apex Cut is a free desktop video editor for macOS: turn your raw clips into a finished short and post it to TikTok, YouTube and Instagram.">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <h1>Apex Cut</h1>
-  <p>Apex Cut is a desktop video editor for the creator brand <strong>toplevelyou</strong>. It cuts silences and bad takes, adds captions and motion graphics, and publishes finished videos to the creator's own YouTube, TikTok and Instagram accounts.</p>
-  <p>Apex Cut is used only by its owner to publish to his own accounts. It is not offered to the public.</p>
-  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
-  <p>Contact: <a href="mailto:toplevelyou@gmail.com">toplevelyou@gmail.com</a></p>
-</main>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./"><img src="icon.svg" alt=""> Apex Cut</a>
+      <nav><a href="#download">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <img src="icon.svg" alt="Apex Cut icon">
+      <div>
+        <h1>Apex Cut</h1>
+        <p class="lead">A free video editor for macOS that turns your raw clips into a finished short, and posts it to TikTok, YouTube and Instagram for you.</p>
+      </div>
+    </div>
+
+    <p>Apex Cut runs on your own Mac. It removes silences and repeated takes, adds captions, zooms, sound effects and on-screen graphics, and exports a vertical 9:16 video. You review everything before it is published. It is built by <a href="https://www.tiktok.com/@toplevelyou">Top Level You</a>, a Spanish-language personal-finance channel in Mexico City, and is now open to any creator as a free public beta.</p>
+
+    <div class="cards">
+      <div class="card"><h3>Edit</h3><p>Combine clips, cut silences and bad takes, add captions, zooms, sound effects and motion graphics. Your audio stays as you recorded it.</p></div>
+      <div class="card"><h3>Review</h3><p>Preview the finished video and edit its caption, cover and settings. Nothing goes out until you press Post.</p></div>
+      <div class="card"><h3>Publish</h3><p>Connect your TikTok in one click and post directly to your profile, or send the video to your TikTok drafts to finish in the app.</p></div>
+    </div>
+
+    <h2 id="download">Download (free beta)</h2>
+    <p><strong>For Macs with Apple silicon (M1 or newer), macOS 11 or later.</strong></p>
+    <p><a class="card" style="display:inline-block;text-decoration:none" href="https://github.com/toplevelyou-creator/apex-cut/releases/latest"><strong>Download Apex Cut for Mac</strong> &nbsp;→&nbsp; latest release (.dmg)</a></p>
+    <h3>Installing</h3>
+    <ol>
+      <li>Open the downloaded <code>.dmg</code> and drag <strong>Apex Cut</strong> into <strong>Applications</strong>.</li>
+      <li>The beta is not signed by Apple yet, so the first time, <strong>right-click Apex Cut ▸ Open ▸ Open</strong>. (Or: System Settings ▸ Privacy &amp; Security ▸ “Open Anyway”.) After that it opens normally.</li>
+      <li>In Apex Cut, open <strong>Publish ▸ Accounts</strong> and press <strong>Connect TikTok</strong>. TikTok’s own sign-in page opens in your browser.</li>
+    </ol>
+    <p class="meta">YouTube and Instagram can also be connected, using your own Google and Meta developer apps (the app shows the steps). One-click sign-in for them is planned.</p>
+
+    <h2>How the TikTok integration works</h2>
+    <ul>
+      <li><strong>Sign in with TikTok (Login Kit).</strong> You authorize Apex Cut on TikTok’s own page. Apex Cut reads only your basic profile (open ID, display name, avatar) to show which account a video will be posted to.</li>
+      <li><strong>Post directly (Content Posting API — Direct Post).</strong> You write the caption, choose who can view the video, choose whether to allow comments, Duet and Stitch, disclose any commercial content, and then press Post.</li>
+      <li><strong>Send to drafts (Content Posting API — Upload).</strong> Or the video goes to your TikTok inbox, and you finish and publish it inside the TikTok app.</li>
+    </ul>
+    <p>Videos are uploaded straight from your Mac to TikTok. Apex Cut does not collect, sell or share your data. Details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+    <h2 id="contact">Contact and support</h2>
+    <p>Questions, bugs or ideas: <a href="mailto:toplevelyou@gmail.com">toplevelyou@gmail.com</a><br>Mauricio Patiño Domínguez — Top Level You, Mexico City, Mexico</p>
+  </main>
+  <footer>
+    <div class="wrap"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><span>© 2026 Top Level You</span></div>
+  </footer>
 </body>
 </html>
